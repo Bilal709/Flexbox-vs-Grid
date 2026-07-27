@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox vs Grid Pricing Layout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Pricing Layout Comparison</h1>
+      <p>One layout rebuilt with Flexbox and again with CSS Grid.</p>
+    </header>
+
+    <main class="comparison">
+      <section class="demo-section">
+        <div class="section-heading">
+          <h2>Flexbox Version</h2>
+          <p>This version uses Flexbox for the card row and spacing.</p>
+        </div>
+
+        <div class="pricing-section flex-demo">
+          <header class="pricing-header">
+            <h3>Starter Plan</h3>
+            <p>Perfect for growing teams that need a polished launch.</p>
+          </header>
+
+          <div class="pricing-cards">
+            <article class="plan-card">
+              <h4>Basic</h4>
+              <p class="price">$19<span>/month</span></p>
+              <ul>
+                <li>1 project</li>
+                <li>Email support</li>
+                <li>Weekly updates</li>
+              </ul>
+            </article>
+
+            <article class="plan-card featured">
+              <h4>Pro</h4>
+              <p class="price">$49<span>/month</span></p>
+              <ul>
+                <li>10 projects</li>
+                <li>Priority support</li>
+                <li>Advanced analytics</li>
+              </ul>
+            </article>
+
+            <article class="plan-card">
+              <h4>Team</h4>
+              <p class="price">$99<span>/month</span></p>
+              <ul>
+                <li>Unlimited projects</li>
+                <li>Dedicated manager</li>
+                <li>Custom workflows</li>
+              </ul>
+            </article>
+          </div>
+
+          <footer class="pricing-footer">
+            <p>Flexible content sizing made this easy to balance.</p>
+          </footer>
+        </div>
+      </section>
+
+      <section class="demo-section">
+        <div class="section-heading">
+          <h2>Grid Version</h2>
+          <p>This version uses CSS Grid to place the cards in a strict layout.</p>
+        </div>
+
+        <div class="pricing-section grid-demo">
+          <header class="pricing-header">
+            <h3>Starter Plan</h3>
+            <p>Perfect for growing teams that need a polished launch.</p>
+          </header>
+
+          <div class="pricing-cards">
+            <article class="plan-card">
+              <h4>Basic</h4>
+              <p class="price">$19<span>/month</span></p>
+              <ul>
+                <li>1 project</li>
+                <li>Email support</li>
+                <li>Weekly updates</li>
+              </ul>
+            </article>
+
+            <article class="plan-card featured">
+              <h4>Pro</h4>
+              <p class="price">$49<span>/month</span></p>
+              <ul>
+                <li>10 projects</li>
+                <li>Priority support</li>
+                <li>Advanced analytics</li>
+              </ul>
+            </article>
+
+            <article class="plan-card">
+              <h4>Team</h4>
+              <p class="price">$99<span>/month</span></p>
+              <ul>
+                <li>Unlimited projects</li>
+                <li>Dedicated manager</li>
+                <li>Custom workflows</li>
+              </ul>
+            </article>
+          </div>
+
+          <footer class="pricing-footer">
+            <p>Grid made the equal-width columns feel very predictable.</p>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <section class="comparison-text" aria-label="Comparison">
+      <h2>Quick Comparison</h2>
+      <p>
+        Flexbox was easier for arranging the cards in a single row with flexible spacing, while Grid felt more precise for creating equal columns and a consistent structure. Grid was slightly more verbose for this layout, but it made the three-column alignment feel more intentional.
+      </p>
+    </section>
+  </body>
+</html>
